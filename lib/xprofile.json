@@ -1,0 +1,9 @@
+{
+  "profiles": {
+    "uniswap.org": {
+      "xAccount": "https://x.com/Uniswap",
+      "project": "uniswap",
+      "confidence": "very-high"
+    }
+  }
+}
